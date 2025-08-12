@@ -1,0 +1,5 @@
+TTS
+mycroft-mimic3-tts
+stable-audio-open
+tortoise-tts
+chatterbot
